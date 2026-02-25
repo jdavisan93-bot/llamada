@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>ejercicio14</title>
+</head>
+
+<body class="bg-light"> 
+
+      <div class="container mt-5">
+    <div class="card p-4">
+      <h4 class="text-center mb-4">ejercicio 14</h4>
+
+      <div class="mb-3">
+        <label class="form-label">Ingrese los minutos de la llamada</label>
+        <input type="number" id="minutos" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Día (domingo u otro)</label>
+        <input type="text" id="dia" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Turno (mañana o tarde)</label>
+        <input type="text" id="turno" class="form-control">
+      </div>
+
+      <button class="btn btn-primary" onclick="llamada()">Calcular pago</button>
+
+      <div class="mt-3">
+        <p id="resultado"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="ejercicio14.js"></script>
+    
+</body>
+</html>
